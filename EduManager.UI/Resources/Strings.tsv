@@ -1,0 +1,393 @@
+Dashboard|Ana səhifə|Overview
+Analytics|Diaqram|Chart
+NewActivity|Yeni fəaliyyət|New activity
+ViewAgenda|Günün qeydləri|Day agenda
+LibraryTotal|Kitab adları|Book titles
+NewsFeed|Elan lenti|Notice feed
+AllDay|Gün ərzində|All day
+Records|Qeydlər|Records
+SaveBeforeLoad|Siyahı yenilənsin? Saxlanmamış qeydlər itəcək.|Reload the list? Unsaved entries will be lost.
+GradeExists|Balı silmək üçün jurnalın silmə əmrindən istifadə edin. Əlaqəli balı yalnız dəyişmək olar.|Use the journal delete action to remove a grade. Linked scores can only be edited.
+UnmarkSaved|Saxlanmış davamiyyət qeydi üçün status seçin.|Choose a status for previously saved attendance.
+Students|Şagirdlər|Students
+Teachers|Müəllimlər|Teachers
+Classes|Siniflər|Classes
+Subjects|Fənlər|Subjects
+Assignments|Dərs bölgüsü|Assignments
+Grades|Qiymət jurnalı|Grade journal
+Attendance|Davamiyyət|Attendance
+Timetable|Dərs cədvəli|Timetable
+Books|Kitab kataloqu|Book catalog
+Loans|Kitab verilişləri|Book loans
+Announcements|Elanlar|Announcements
+Accounts|Hesablar|Accounts
+Audit|Fəaliyyət jurnalı|Activity log
+Settings|Tənzimləmələr|Settings
+Reports|Hesabatlar|Reports
+Rankings|Şagird reytinqi|Student rankings
+ClassStatistics|Sinif statistikası|Class statistics
+GradeStatistics|Akademik göstəricilər|Academic performance
+AttendanceStatistics|Davamiyyət hesabatı|Attendance report
+School|MƏKTƏB|SCHOOL
+Learning|TƏDRİS|ACADEMICS
+Operations|İDARƏETMƏ|OPERATIONS
+System|SİSTEM|SYSTEM
+Administrator|Administrator|Administrator
+Teacher|Müəllim|Teacher
+Student|Şagird|Student
+Female|Qadın|Female
+Male|Kişi|Male
+Unspecified|Göstərilməyib|Unspecified
+Quiz|Kiçik summativ|Quiz
+Exam|İmtahan|Exam
+Project|Layihə|Project
+Classwork|Sinif işi|Classwork
+Present|İştirak edib|Present
+Absent|Qaib|Absent
+Late|Gecikib|Late
+Excused|Üzrlü qaib|Excused absence
+Everyone|Hamı|Everyone
+Administrators|Administratorlar|Administrators
+Normal|Adi|Normal
+Important|Vacib|Important
+Urgent|Təcili|Urgent
+Monday|Bazar ertəsi|Monday
+Tuesday|Çərşənbə axşamı|Tuesday
+Wednesday|Çərşənbə|Wednesday
+Thursday|Cümə axşamı|Thursday
+Friday|Cümə|Friday
+FirstName|Ad|First name
+LastName|Soyad|Last name
+Class|Sinif|Class
+BirthDate|Doğum tarixi|Birth date
+Gender|Cins|Gender
+Phone|Telefon|Phone
+Guardian|Valideyn / qəyyum|Parent / guardian
+GuardianPhone|Əlaqə nömrəsi|Guardian phone
+Address|Ünvan|Address
+EnrolledOn|Qəbul tarixi|Enrollment date
+Active|Aktiv|Active
+Inactive|Deaktiv|Inactive
+Email|E-poçt|Email
+AcademicYear|Tədris ili|Academic year
+Supervisor|Sinif rəhbəri|Supervisor
+Capacity|Tutum|Capacity
+StudentCount|Şagird sayı|Student count
+Code|Kod|Code
+Subject|Fənn|Subject
+Assignment|Tədris təyinatı|Teaching assignment
+Date|Tarix|Date
+From|Başlanğıc tarixi|From
+To|Bitmə tarixi|To
+Assessment|Qiymətləndirmə|Assessment
+Score|Bal|Score
+Status|Status|Status
+Day|Gün|Day
+Start|Başlama vaxtı|Start time
+Duration|Müddət (dəqiqə)|Duration (minutes)
+Classroom|Kabinet|Room
+BookTitle|Kitabın adı|Book title
+Book|Kitab|Book
+Author|Müəllif|Author
+ISBN|ISBN|ISBN
+Category|Kateqoriya|Category
+TotalCopies|Nüsxə sayı|Total copies
+AvailableCopies|Boş nüsxələr|Available copies
+BorrowedOn|Verilmə tarixi|Borrowed on
+DueOn|Son qaytarma tarixi|Due date
+ReturnedOn|Qaytarılma tarixi|Returned on
+Overdue|Gecikmiş|Overdue
+Title|Başlıq|Title
+Body|Elanın mətni|Message
+PublishedOn|Yayım tarixi|Publication date
+Audience|Auditoriya|Audience
+Priority|Prioritet|Priority
+Username|İstifadəçi adı|Username
+Role|Rol|Role
+Person|Şəxs|Person
+Password|Şifrə|Password
+NewPassword|Yeni şifrə|New password
+CurrentPassword|Cari şifrə|Current password
+RepeatPassword|Şifrəni təkrarlayın|Repeat password
+PasswordOptional|Yeni şifrə (istəyə görə)|New password (optional)
+UtcTime|Vaxt (UTC)|Time (UTC)
+Action|Əməliyyat|Action
+Entity|Obyekt|Entity
+TargetId|Qeyd nömrəsi|Record ID
+Position|Yer|Position
+Count|Say|Count
+Average|Orta bal|Average score
+Minimum|Minimum|Minimum
+Maximum|Maksimum|Maximum
+AttendanceRate|İştirak faizi (%)|Attendance rate (%)
+Add|Əlavə et|Add
+Edit|Redaktə et|Edit
+Delete|Sil|Delete
+View|Bax|View
+Profile|Profil|Profile
+Save|Yadda saxla|Save
+Cancel|Ləğv et|Cancel
+Close|Bağla|Close
+Refresh|Yenilə|Refresh
+Search|Axtar|Search
+Filters|Filtrlər|Filters
+Reset|Sıfırla|Reset
+All|Hamısı|All
+None|Seçilməyib|None
+Yes|Bəli|Yes
+No|Xeyr|No
+Loading|Məlumat yüklənir…|Loading…
+Empty|Uyğun qeyd tapılmadı.|No matching records.
+Rows|{0} qeyd|{0} records
+Saved|Dəyişikliklər yadda saxlanıldı.|Changes saved.
+Deleted|Əməliyyat tamamlandı.|Operation completed.
+DeleteConfirm|Seçilmiş qeydi silmək istəyirsiniz? Əlaqəli tarixçə varsa, silinmə dayandırılacaq.|Delete the selected record? Records with linked history are protected.
+DeleteStudentConfirm|Şagird silinsin? Tarixçəsi və ya hesabı varsa, profil deaktiv ediləcək.|Delete this student? A profile with history or an account will be deactivated.
+SelectRow|Əvvəlcə siyahıdan qeyd seçin.|Select a record first.
+ChooseValue|Siyahıdan tələb olunan dəyəri seçin.|Choose the required value from the list.
+Unexpected|Əməliyyat tamamlanmadı. Məlumatları yoxlayın və yenidən cəhd edin.|The operation could not be completed. Check the details and try again.
+DbError|SQL Server əməliyyatı yerinə yetirilmədi. Bağlantını, icazələri və SQL Server vəziyyətini yoxlayın.|The SQL Server operation failed. Check the connection, permissions and server status.
+DbConflict|Qeyd təkrarlanır və ya başqa məlumatlarla əlaqəlidir. Yeniləyib təkrar yoxlayın.|This record is duplicated or linked to other data. Refresh and try again.
+FileError|Faylı açmaq və ya yazmaq mümkün olmadı. Yolu və icazələri yoxlayın.|The file could not be opened or written. Check its path and permissions.
+InvalidImage|Şəkli oxumaq mümkün olmadı. Etibarlı PNG, JPEG və ya BMP faylı seçin.|Select a valid PNG, JPEG or BMP image.
+Photo|Profil şəkli|Profile photo
+Browse|Fayl seç|Browse
+RemovePhoto|Şəkli götür|Remove photo
+SignIn|Daxil ol|Sign in
+Welcome|Xoş gəlmisiniz|Welcome back
+LoginDescription|Davam etmək üçün məktəb hesabınıza daxil olun.|Sign in to continue to your school workspace.
+BrandLine|Məktəb idarəetməsi|School management
+BrandDescription|Şagirdlər, müəllimlər və gündəlik tədris üçün vahid iş mühiti.|One workspace for students, teachers and everyday school operations.
+Connect|Bağlantı qur|Connect
+Database|Verilənlər bazası|Database
+DatabaseSetup|SQL Server bağlantısı|SQL Server connection
+Server|Server / instansiya|Server / instance
+TrustCertificate|Server sertifikatına etibar et|Trust server certificate
+Detect|Serveri tap|Detect Server
+DbDetected|SQL Server tapıldı.|SQL Server detected.
+DbNotDetected|SQL Server aşkarlanmadı. Server adını əl ilə daxil edin.|No SQL Server instance was detected. Enter the server name manually.
+DbReady|SQL Server bağlantısı aktivdir|SQL Server connected
+DbRequired|Başlamaq üçün SQL Server bağlantısını qurun.|Set up a SQL Server connection to get started.
+SetupMode|İlkin quraşdırma|Initial setup
+DemoData|Nümayiş məlumatları və üç nümunə hesab əlavə et|Add demo data and three sample accounts
+CreateAdmin|Administrator şifrəsini yarat|Create the administrator password
+PasswordMismatch|Şifrələr bir-birinə uyğun gəlmir.|The passwords do not match.
+Logout|Sistemdən çıx|Sign out
+Language|Dil|Language
+Theme|Görünüş|Appearance
+Light|İşıqlı|Light
+Dark|Qaranlıq|Dark
+SchoolName|Məktəbin adı|School name
+ChangePassword|Şifrəni dəyiş|Change password
+Preferences|Fərdi seçimlər|Preferences
+DatabaseTools|Verilənlər bazasına xidmət|Database maintenance
+Backup|Ehtiyat nüsxə yarat|Create backup
+Restore|Nüsxəni bərpa et|Restore a copy
+RestoreName|Yeni bazanın adı|New database name
+RestoreConfirm|Ehtiyat nüsxəsi yeni verilənlər bazasına bərpa edilsin?|Restore the backup to a new database?
+RestoreDone|Nüsxə yaradıldı. İstifadə etmək üçün həmin bazaya qoşulun.|Database copy restored. Connect to that database to use it.
+PathForServer|Fayl yolu SQL Server-in işlədiyi kompüterə aiddir.|The file path refers to the computer running SQL Server.
+BackupPath|Yeni .bak faylının serverdəki yolu|Path to a new .bak file on the server
+RestorePath|.bak faylının serverdəki yolu|Path to the .bak file on the server
+AttendanceToday|Bugünkü davamiyyət|Today's attendance
+WeeklyAttendance|Həftəlik davamiyyət|Weekly attendance
+GradeDistribution|Bal bölgüsü|Score distribution
+RecentStudents|Son qəbul edilən şagirdlər|Recently enrolled students
+TopStudents|Ən yüksək nəticələr|Top-performing students
+RecentAnnouncements|Son elanlar|Recent announcements
+OverdueBooks|Gecikmiş kitablar|Overdue books
+NoData|Məlumat yoxdur|No data
+Session|Davamiyyət sessiyası|Attendance session
+MarkAll|Hamısına tətbiq et|Apply to all
+Unmarked|Qeyd edilməyib|Unmarked
+Borrow|Kitab ver|Borrow book
+Return|Qaytar|Return book
+ReturnConfirm|Seçilmiş kitab qaytarılmış kimi qeydə alınsın?|Mark the selected loan as returned?
+History|Tarixçə|History
+TeacherAccount|Müəllim hesabı yarat|Create teacher account
+StudentAccount|Şagird hesabı yarat|Create student account
+ExportCsv|CSV|CSV
+ExportExcel|Excel|Excel
+ExportPdf|PDF|PDF
+AllRecords|Bütün qeydlər|All records
+PrintPreview|Çapa baxış|Print preview
+PreviewPrint|Çap et|Print
+PreviewZoom|Miqyas|Zoom
+PreviewAuto|Avtomatik|Auto
+PreviewPage|Səhifə|Page
+PreviewOne|1 səhifə|1 page
+PreviewMany|{0} səhifə|{0} pages
+PrintHint|PDF üçün çap pəncərəsində «Microsoft Print to PDF» seçin.|For a PDF, choose Microsoft Print to PDF in the print dialog.
+ReportType|Hesabat növü|Report type
+Page|Səhifə {0}|Page {0}
+WeeklyView|Həftəlik görünüş|Weekly view
+ShowList|Siyahı görünüşü|List view
+MaintenanceSaved|SQL Server əməliyyatı tamamlandı.|SQL Server operation completed.
+SignOutConfirm|Hesabdan çıxmaq istəyirsiniz?|Sign out of this account?
+OnlineSchool|EduManager · məktəb sistemi|EduManager · school workspace
+GradeHistory|Qiymət tarixçəsi|Grade history
+AttendanceHistory|Davamiyyət tarixçəsi|Attendance history
+LoanHistory|Kitab tarixçəsi|Borrowing history
+InvalidDatabase|Baza adı latın hərfi ilə başlamalıdır. Yalnız hərf, rəqəm və alt xətt istifadə edin.|Start with a letter. Use only letters, digits and underscores.
+ForeignDatabase|Bu verilənlər bazasında EduManager-ə aid olmayan cədvəllər var.|This database contains tables that belong to another application.
+SessionExpired|Sessiya bitib. Yenidən daxil olun.|Your session ended. Sign in again.
+StudentDeleteResult|Şagird silindi və ya tarixçəsi olduğu üçün deaktiv edildi.|The student was deleted or deactivated to preserve history.
+EditRecent|Qeydə bax|Open record
+FieldRequired|Tələb olunan sahəni doldurun.|Fill in the required field.
+Scheduled|Planlaşdırılıb|Scheduled
+Created|Yaradıldı|Created
+Updated|Yeniləndi|Updated
+PasswordChanged|Şifrə dəyişdirildi|Password changed
+SessionSaved|Sessiya saxlanıldı|Session saved
+Borrowed|Verildi|Borrowed
+Returned|Qaytarıldı|Returned
+DeletedOrDeactivated|Silindi və ya deaktiv edildi|Deleted or deactivated
+Account|Hesab|Account
+Setting|Parametr|Setting
+Lesson|Dərs|Lesson
+BookLoan|Kitab verilişi|Book loan
+Announcement|Elan|Announcement
+Print|Çap et / PDF|Print / PDF
+RosterRefresh|Əvvəlcə seçilmiş tarix və təyinat üçün siyahını yeniləyin.|Load the roster for the selected date and assignment first.
+BackupPathInvalid|.bak faylı üçün tam server yolu daxil edin.|Enter the full server path to a .bak file.
+RestoreCancelled|Bərpa ləğv edildi.|Restore cancelled.
+BackupExists|Bu adda ehtiyat nüsxəsi var. Yeni fayl adı seçin.|A backup file with that name already exists. Choose a new file.
+RestoreExists|Bərpa üçün yeni verilənlər bazası adı seçin.|Choose a new database name for the restored copy.
+Exams|İmtahanlar|Examinations
+Homework|Ev tapşırıqları|Homework
+Events|Tədbirlər|Events
+Calendar|Təqvim|Calendar
+Notifications|Bildirişlər|Notifications
+SearchAll|Ümumi axtarış|Search everywhere
+QuickActions|Sürətli əməliyyatlar|Quick actions
+Remember|İstifadəçi adını yadda saxla|Remember username
+Caps|Caps Lock aktivdir|Caps Lock is on
+Reveal|Göstər|Show
+Conceal|Gizlət|Hide
+ToggleNav|Menyunu aç və ya yığ|Expand or collapse navigation
+Appearance|Mövzunu dəyiş|Switch theme
+Menu|Hesab menyusu|Account menu
+Discard|Yadda saxlanmamış dəyişikliklər ləğv edilsin?|Discard unsaved changes?
+RegistrationNumber|Qeydiyyat №|Registration no.
+Notes|Qeydlər|Notes
+Specialization|İxtisas|Specialization
+EmployedOn|İşə qəbul tarixi|Employment date
+PublicationYear|Nəşr ili|Publication year
+Extend|Müddəti uzat|Extend loan
+ExpiresOn|Bitmə tarixi|Expiry date
+Description|Təsvir|Description
+SchoolEvent|Məktəb tədbiri|School event
+Meeting|Görüş|Meeting
+Examination|İmtahan|Examination
+Holiday|Tətil|Holiday
+AcademicActivity|Tədris fəaliyyəti|Academic activity
+EventCategory|Tədbirin növü|Event category
+Cancelled|Ləğv edilib|Cancelled
+Planned|Planlaşdırılıb|Planned
+Pending|Gözləyir|Pending
+Completed|Tamamlanıb|Completed
+Points|Toplanan bal|Points
+MaximumPoints|Maksimum bal|Maximum points
+AveragePoints|Orta nəticə|Mean points
+Level|Səviyyə|Level
+Excellent|Əla|Excellent
+Good|Yaxşı|Good
+Satisfactory|Kafi|Satisfactory
+NeedsImprovement|İnkişaf tələb edir|Needs improvement
+Results|Nəticələr|Results
+CancelWork|İşi ləğv et|Cancel activity
+CancelWorkConfirm|Seçilmiş işi ləğv etmək istəyirsiniz?|Cancel the selected activity?
+Coursework|Tədris işi|Coursework
+MarkedRead|Oxunmuş kimi qeyd edildi|Marked as read
+MarkRead|Oxunmuş kimi qeyd et|Mark as read
+ReadAll|Hamısını oxunmuş kimi qeyd et|Mark all as read
+Unread|Oxunmayıb|Unread
+Read|Oxunub|Read
+Open|Aç|Open
+Extended|Müddət uzadıldı|Extended
+Bulk|Toplu qiymətləndirmə|Bulk grading
+AllPresent|Hamı iştirak edib|All present
+SelectedAbsent|Seçilənlər qaibdir|Selected absent
+Today|Bu gün|Today
+Month|Ay|Month
+Week|Həftə|Week
+Previous|Əvvəlki|Previous
+Next|Növbəti|Next
+Term|Yarımil|Semester
+FirstTerm|I yarımil|First semester
+SecondTerm|II yarımil|Second semester
+SchoolSettings|Məktəb profili|School profile
+Logo|Məktəbin loqosu|School logo
+Contact|Əlaqə|Contact
+ReportHeader|Hesabat başlığı|Report header
+DefaultLanguage|Standart dil|Default language
+DefaultTheme|Standart mövzu|Default theme
+Thresholds|Nümunə qiymət hədləri · 100 bal|Demo grading thresholds · 100 points
+Monthly|Aylıq davamiyyət|Monthly attendance
+BySubject|Fənlər üzrə orta bal|Average by subject
+ByClass|Siniflər üzrə orta bal|Average by class
+EnrollmentTrend|Şagird qəbulu|Student enrollment
+AttendanceAttention|Davamiyyət 85%-dən aşağıdır|Attendance below 85%
+TodayLessons|Bugünkü dərslər|Today's lessons
+UpcomingEvents|Yaxın tədbirlər|Upcoming events
+UpcomingExams|Gələcək imtahanlar|Upcoming exams
+Deadlines|Son təhvil tarixləri|Homework deadlines
+ActiveLoans|Açıq verilişlər|Active loans
+BorrowedBooks|Götürülmüş kitablar|Borrowed books
+ActiveStudents|Aktiv şagirdlər|Active students
+ActiveTeachers|Aktiv müəllimlər|Active teachers
+PendingGrades|Qiymətləndirmə gözləyir|Pending grading
+AttendanceTasks|Qeyd gözləyən dərslər|Unmarked lessons
+OverallAttendance|Ümumi davamiyyət|Overall attendance
+Performance|Akademik nəticələr|Performance
+RecentGrades|Son qiymətlər|Recent grades
+FullName|Ad və soyad|Full name
+Personal|Şəxsi məlumatlar|Personal information
+Workload|Həftəlik yük (dəq.)|Weekly minutes
+Library|Kitabxana|Library
+Upload|Sənəd əlavə et|Attach document
+Download|Sənədi saxla|Save document
+RemoveFile|Sənədi çıxar|Remove document
+CalendarHelp|Tarixi seçərək həmin günün qeydlərini açın.|Select a date to view its agenda.
+NoMatching|Filtrləri dəyişin və ya axtarışı təmizləyin.|Adjust your filters or clear the search.
+NoNotifications|Yeni bildiriş yoxdur.|You are all caught up.
+ScoreHint|Boş xana qiymətləndirilməmiş işi göstərir.|A blank score means ungraded.
+InvalidScore|Tam ədəd daxil edin və bal həddini yoxlayın.|Enter a whole number within the score range.
+SetupHint|İlk bağlantı üçün serveri seçin. Növbəti girişdə seçim saxlanılır.|Choose the server once. The connection will be remembered.
+DemoSetup|Nümayiş bazasını aç|Open demo database
+DemoConfirm|Ayrıca SchoolDB_Demo2 bazası yaradılsın? Mövcud demo bazası varsa, ona qoşulacaqsınız.|Create a separate SchoolDB_Demo2 database or reconnect to the existing demo?
+OneInstance|EduManager artıq açıqdır.|EduManager is already open.
+Archive|Arxivləşdir|Archive
+Unarchive|Aktivləşdir|Activate
+ArchiveConfirm|Seçilmiş qeydin aktivlik statusu dəyişdirilsin?|Change the active status of the selected record?
+Saturday|Şənbə|Saturday
+Sunday|Bazar|Sunday
+AssessmentTitle|Qiymətləndirmənin adı|Assessment title
+CurrentWeek|Cari həftə|This week
+NewStudent|Yeni şagird|New student
+NewTeacher|Yeni müəllim|New teacher
+NewGrade|Qiymət yaz|Enter grade
+NewNotice|Elan yarat|Post announcement
+GradesHint|100 bal üzrə|Out of 100
+ThisWeek|Son 7 gün|Last 7 days
+SchoolOverview|Məktəb üzrə icmal|School overview
+EnrollmentInfo|Qeydiyyat məlumatları|Enrollment details
+CheckDetails|Əməliyyat baş tutmadı|Couldn’t complete the action
+ProfileOverview|İcmal|Overview
+ExportMenu|İxrac və çap|Export & print
+SearchGuide|Axtarış üçün yazın   ·   ↑ ↓  Seçin    Enter  Açın    Esc  Bağlayın|Type to search   ·   ↑ ↓  Select    Enter  Open    Esc  Close
+MoreItems|+{0} qeyd|+{0} more
+MoreFilters|Digər filtrlər|More filters
+MyAccount|Hesabım|My account
+NewEvent|Yeni tədbir|New event
+SelectLesson|Siyahını açmaq üçün sinfi və dərsi seçin.|Select the class and lesson to load the list.
+MyOverview|Şəxsi icmal|My overview
+ScoreTrend|Bal dinamikası|Score trend
+ReportSummary|Hesabatın yekunu|Report summary
+NoPrinter|Microsoft Print to PDF printeri əlçatan deyil.|Microsoft Print to PDF is unavailable.
+AttachmentError|Sənədin formatını və ölçüsünü yoxlayın (ən çox 5 MB).|Check the document type and size (up to 5 MB).
+Required|Ulduzlu sahələr mütləqdir.|Fields marked with an asterisk are required.
+Catalog|Kataloq|Catalog
+PendingWork|Qiymətləndirmə|Grading
+SignInLog|Sistemə giriş|Signed in
+DeletedLog|Silindi|Deleted

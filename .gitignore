@@ -1,0 +1,16 @@
+.build/
+.vs/
+**/bin/
+**/obj/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.bak
+*.mdf
+*.ldf
+*.db
+*.zip
+appsettings.local.json
+preferences.json
+*.trx
